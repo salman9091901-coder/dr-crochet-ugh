@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr Crochet_Ugh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo.jpeg" alt="Dr Crochet_Ugh Logo" class="logo">
+    <h1>Handcrafted with Love & Stitches</h1>
+    <div class="buttons">
+      <a href="shop.html" class="btn">Shop Now</a>
+      <a href="https://www.instagram.com/dr.crochet_ugh?igsh=eXBuZXZ0MTFzbm1z&utm_source=qr"
+         target="_blank" class="btn-outline">Message us on Instagram</a>
+    </div>
+  </header>
+  <footer>
+    <p>© 2025 Dr Crochet_Ugh — All rights reserved.</p>
+  </footer>
+</body><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop - Dr Crochet_Ugh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <!-- 💚 Logo + title -->
+    <img src="logo.jpeg" alt="Dr Crochet_Ugh Logo" class="logo">
+    <h1>Shop Our Crochet Creations</h1>
+    <p class="subtitle">Handmade with love & care</p>
+  </header>
+
+  <!-- 🧺 Add Product Section -->
+  <section id="productForm">
+    <h2>Add a Product</h2>
+    <input type="text" id="prodName" placeholder="Product name">
+    <input type="text" id="prodPrice" placeholder="Price">
+    <input type="text" id="prodSize" placeholder="Size options (S, M, L)">
+    <input type="text" id="prodImage" placeholder="Image URL">
+    <button onclick="addProduct()">Add Product</button>
+  </section>
+
+  <!-- 🪡 Product Grid -->
+  <section id="productList" class="grid"></section>
+
+  <!-- 🛒 Checkout Button -->
+  <div class="center">
+    <a href="checkout.html" class="btn">Go to Checkout</a>
+  </div>
+
+  <footer>
+    <a href="index.html" class="btn-outline">Back Home</a><br>
+    <a href="https://www.instagram.com/dr.crochet_ugh?igsh=eXBuZXZ0MTFzbm1z&utm_source=qr"
+       target="_blank" class="btn-outline">Message us on Instagram</a>
+  </footer>
+
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - Dr Crochet_Ugh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>Checkout</h1></header>
+
+  <section id="cartSummary"></section>
+
+  <form id="checkoutForm">
+    <input type="text" id="custName" placeholder="Full Name" required>
+    <input type="text" id="custAddress" placeholder="Address" required>
+    <input type="text" id="custContact" placeholder="Contact Number" required>
+    <textarea id="custComments" placeholder="Order details / comments"></textarea>
+    <input type="text" id="transactionId" placeholder="Easypaisa or JazzCash Transaction ID" required>
+    <p class="note">⚠️ Delivery charges depend on your area.</p>
+    <button type="submit" class="btn">Submit Order</button>
+  </form>
+
+  <footer>
+    <a href="https://www.instagram.com/dr.crochet_ugh?igsh=eXBuZXZ0MTFzbm1z&utm_source=qr"
+       target="_blank" class="btn-outline">Message us on Instagram</a>
+  </footer>
+
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
